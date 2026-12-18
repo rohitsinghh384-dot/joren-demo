@@ -1,0 +1,5 @@
+.logo { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--ink); font-weight: var(--fw-bold); line-height: 1; }
+.logo__word { font-size: var(--fs-xl); letter-spacing: -0.01em; }
+.logo__mark { background: var(--accent); color: #fff; font-size: var(--fs-xs); font-weight: var(--fw-bold); padding: var(--space-1) 6px; border-radius: 4px; letter-spacing: 0.04em; }
+.logo--lg .logo__word { font-size: var(--fs-2xl); }
+.logo--lg .logo__mark { font-size: var(--fs-sm); padding: 5px 8px; border-radius: 5px; }

@@ -1,0 +1,56 @@
+# File map
+
+- docs/SPEC.md: product spec: data model, business rules, routes, visual tokens
+- CLAUDE.md: conventions and commands for working in this project
+- index.html: Vite entry, loads Noto Sans JP, title "Joren demo"
+- vercel.json: rewrites all routes to /index.html (SPA)
+- vite.config.ts: Vite + React plugin, dev port 5173
+- tsconfig*.json: TypeScript project config (strict)
+- src/main.tsx: React root, BrowserRouter, global CSS
+- src/App.tsx: route table and ToastProvider
+- src/styles/tokens.css: design tokens (colours, type, spacing, radius, shadow)
+- src/styles/base.css: reset, body, focus outlines, small utility classes
+- src/data/types.ts: all shared types (Restaurant, MenuItem, Customer, Order, Reward, Campaign, ...)
+- src/data/constants.ts: language list, allergen/dietary/category lists, restaurant slug
+- src/data/menu.ts: the 18-item Hinata menu with 4-language names and descriptions
+- src/data/offers.ts: campaign offer labels (4 languages) and owner-facing offer names
+- src/data/messages.ts: builders for signup-reward and campaign message text
+- src/data/seed.ts: deterministic demo data: restaurant, ~48 customers, ~150 orders, rewards, campaigns, outbox
+- src/store/derive.ts: pure helpers: customer stats, segment membership, order totals
+- src/store/store.ts: state, localStorage + cross-tab sync, all actions and selectors (API in header comment)
+- src/store/useStore.ts: React hooks useStore() and useSession()
+- src/i18n/strings.ts: Lang, t(), detectLang(), customer-site dictionary in 4 languages, chatbot keywords
+- src/lib/format.ts: yen, approximate foreign prices, relative time, dates
+- src/lib/csv.ts: customers CSV build + download
+- src/lib/ids.ts: ids, reward codes "JR-XXXX", seeded PRNG
+- src/components/: shared UI: Logo, Button, Chip, Badge, Sheet, Modal, Toast (each with its own CSS), index.ts barrel
+- src/pages/Hub.tsx: demo hub at "/": QR codes, staff/owner cards, inbox link, reset
+- src/pages/Inbox.tsx: simulated message inbox at /inbox
+- src/pages/customer/CustomerApp.tsx: customer site shell (phone frame), routing menu / order status / profile, cart + place-order + sign-in flow, menu view with scroll-spy tabs
+- src/pages/customer/CustomerApp.css: all customer-site styles (shell, header, cards, sheets, status, profile, chat)
+- src/pages/customer/useCart.ts: sessionStorage-backed cart and current-order-id hooks (per table)
+- src/pages/customer/menuLogic.ts: section list, dietary/allergen filter logic (AND)
+- src/pages/customer/Header.tsx: restaurant name, table chip, language switcher, My page link
+- src/pages/customer/SignupBanner.tsx: sign-up hook banner / welcome-back line
+- src/pages/customer/FilterBar.tsx: dietary chips, allergen sheet, filter note
+- src/pages/customer/CategoryTabs.tsx: sticky category tabs
+- src/pages/customer/MenuItemCard.tsx: menu item card (tile, tags, price, add / sold out)
+- src/pages/customer/QtyStepper.tsx: +/- quantity stepper
+- src/pages/customer/CartSheet.tsx: cart sheet: lines, notes, reward toggle, total, place order
+- src/pages/customer/SignInSheet.tsx: sign-in sheet: LINE (mock consent modal), email form + privacy modal, guest
+- src/pages/customer/OrderStatus.tsx: live order status (pending / approved / rejected), reward card, summary
+- src/pages/customer/Profile.tsx: /me page: profile, stats, rewards, orders, messages, sign out
+- src/pages/customer/Chatbot.tsx: menu chatbot (add-on only): keyword matching, mini item cards
+- src/pages/staff/StaffApp.tsx: staff tablet: header, pending-order feed, approved-recently list, new-order button
+- src/pages/staff/OrderCard.tsx: one pending order card (timer, customer badge, reward, Approve / Reject reasons)
+- src/pages/staff/NewOrderModal.tsx: staff-placed order: table, item picker, customer lookup, place and approve
+- src/pages/staff/ItemName.tsx: Japanese-first item name with small English line
+- src/pages/staff/sound.ts: WebAudio two-tone beep, unlocked by the sound toggle
+- src/pages/staff/StaffApp.css: all staff tablet styles (tokens only)
+- src/pages/owner/OwnerApp.tsx: owner dashboard shell: sidebar, top bar, tab routing via ?tab=
+- src/pages/owner/OwnerApp.css: all owner dashboard styles (ow- prefix)
+- src/pages/owner/OverviewTab.tsx: KPI tiles, inline-SVG weekly stacked bars, recent messages table
+- src/pages/owner/CustomersTab.tsx: segment chips, search, sortable table, customer drawer, CSV download
+- src/pages/owner/MessagesTab.tsx: composer with phone preview, confirm modal, campaign results list
+- src/pages/owner/MenuTab.tsx: menu by category, sold-out switches, mock change request
+- src/pages/owner/SettingsTab.tsx: plan and chatbot add-on, sign-up reward, data export, demo reset

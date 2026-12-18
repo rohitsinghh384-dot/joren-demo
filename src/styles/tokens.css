@@ -1,0 +1,46 @@
+:root {
+  --font: 'Noto Sans JP', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fs-2xl: 32px;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  --bg: #faf7f2;
+  --surface: #ffffff;
+  --ink: #1f1b16;
+  --muted: #6b635a;
+  --line: #e7e0d6;
+  --accent: #c8432b;
+  --accent-soft: #f6e3dd;
+  --success: #2f7d4f;
+  --warning: #b7791f;
+  --danger: #b42318;
+  --line-green: #06c755;
+
+  --series-new: #d9a08f;
+  --series-return: #c8432b;
+
+  --radius-card: 12px;
+  --radius-sheet: 16px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-sheet: 0 8px 32px rgba(0, 0, 0, 0.18);
+
+  --tap-min: 44px;
+  --tap-staff: 56px;
+}
